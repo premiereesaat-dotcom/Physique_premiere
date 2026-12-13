@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Icône Prisme : un prisme dessiné au trait, qui ouvre un rayon blanc en couleurs. -->
+  <!-- Icône Prisme : un prisme dessiné au trait, qui dévie un rayon blanc et l'ouvre en couleurs. -->
   <rect width="512" height="512" rx="96" fill="#3b2d72"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M40 300L196 262" stroke="#ffffff" stroke-width="26"/>
     <path d="M232 88L104 404h256z" stroke="#ffffff" stroke-width="24"/>
-    <path d="M300 252L472 176" stroke="#ff7a4f" stroke-width="24"/>
-    <path d="M300 258L472 232" stroke="#ffd23f" stroke-width="24"/>
-    <path d="M300 264L472 288" stroke="#5fd393" stroke-width="24"/>
-    <path d="M300 270L472 344" stroke="#8fb0ff" stroke-width="24"/>
+    <path d="M36 302L168 246" stroke="#ffffff" stroke-width="26"/>
+    <path d="M168 246L296 246" stroke="#ffffff" stroke-width="10" stroke-dasharray="6 18"/>
+    <path d="M296 246L476 282" stroke="#ff7a4f" stroke-width="22"/>
+    <path d="M296 246L476 318" stroke="#ffd23f" stroke-width="22"/>
+    <path d="M296 246L476 354" stroke="#5fd393" stroke-width="22"/>
+    <path d="M296 246L476 390" stroke="#8fb0ff" stroke-width="22"/>
   </g>
 </svg>

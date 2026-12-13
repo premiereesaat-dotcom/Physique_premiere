@@ -22,18 +22,18 @@ window.DESSINS = {
 };
 
 /* Le dessin de l'accueil : un prisme qui ouvre un rayon blanc en arc-en-ciel, */
-window.DESSIN_ACCUEIL = `<svg class="dessin-accueil" viewBox="0 20 420 220" role="img" aria-label="Un prisme décompose un rayon de lumière blanche en couleurs">
+window.DESSIN_ACCUEIL = `<svg class="dessin-accueil" viewBox="0 20 420 220" role="img" aria-label="Un prisme dévie un rayon de lumière blanche et le décompose en couleurs">
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 168L148 132" stroke="currentColor" stroke-width="7"/>
     <path d="M170 34L84 214h172z" stroke="currentColor" stroke-width="4" fill="color-mix(in srgb,currentColor 8%,transparent)"/>
-    <path d="M148 132L216 130" stroke="currentColor" stroke-width="3" stroke-dasharray="3 6"/>
+    <path d="M10 160L127 124" stroke="currentColor" stroke-width="7"/>
+    <path d="M127 124L213 124" stroke="currentColor" stroke-width="3" stroke-dasharray="3 6"/>
     <g stroke-width="7">
-      <path d="M216 130L410 86" stroke="#d63a2a"/>
-      <path d="M216 132L410 112" stroke="#ef8a1c"/>
-      <path d="M216 134L410 138" stroke="#f2c81e"/>
-      <path d="M216 136L410 164" stroke="#3aa45a"/>
-      <path d="M216 138L410 190" stroke="#2f6fd1"/>
-      <path d="M216 140L410 216" stroke="#7a48c4"/>
+      <path d="M213 124L410 163" stroke="#d63a2a"/>
+      <path d="M213 124L410 173" stroke="#ef8a1c"/>
+      <path d="M213 124L410 183" stroke="#f2c81e"/>
+      <path d="M213 124L410 195" stroke="#3aa45a"/>
+      <path d="M213 124L410 207" stroke="#2f6fd1"/>
+      <path d="M213 124L410 219" stroke="#7a48c4"/>
     </g>
   </g>
 </svg>`;

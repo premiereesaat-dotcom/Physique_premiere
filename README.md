@@ -7,7 +7,7 @@ Tous les fichiers sont à la racine : il n'y a aucun dossier.
 1. Sur l'ordinateur, **dézippe** le fichier zip (clic droit, « Extraire tout »). Ne dépose jamais le zip lui-même sur GitHub.
 2. Crée un **nouveau** dépôt sur GitHub, séparé d'Escalera, d'Encre et de Compas, par exemple `physique` : bouton « New », coche « Public », puis « Create repository ».
 3. Clique sur « uploading an existing file » (ou « Add file » → « Upload files »).
-4. Sélectionne tous les fichiers extraits (14 fichiers) et glisse-les ensemble dans la fenêtre. Clique sur « Commit changes ».
+4. Sélectionne tous les fichiers extraits (25 fichiers) et glisse-les ensemble dans la fenêtre. Clique sur « Commit changes ».
 5. Dans le dépôt : Settings → Pages → Source « Deploy from a branch », branche `main`, dossier `/ (root)`. Enregistre.
 6. Après une ou deux minutes, le site est à l'adresse `https://<ton-identifiant>.github.io/physique/`.
 
@@ -19,16 +19,16 @@ Tous les fichiers sont à la racine : il n'y a aucun dossier.
 - `positionnement.js` : les 15 questions du test de départ.
 - `svg.js` : les pictogrammes et le dessin d'accueil, écrits à la main en SVG.
 - `manifest.json`, `sw.js`, `icone.svg`, `icone-192.png`, `icone-512.png`, `apple-touch-icon.png` : ce qui permet d'installer le site comme une appli et de l'utiliser sans réseau. L'icône est un prisme dessiné au trait ; les PNG en sont de simples copies à la bonne taille.
-- `module-peinture.js` : le premier module, « Fabriquer une peinture ».
-
-Les onze autres modules sont déjà annoncés sur l'accueil (« Bientôt ») et apparaîtront tout seuls dès que leur fichier sera déposé :
-- Voir et faire voir des objets : `module-couleurs.js`, `module-lumiere.js`, `module-sources.js`, `module-photo.js`, `module-invisible.js`.
-- Connaître et transformer les matériaux : `module-materiaux.js`, `module-carbone.js`, `module-polymeres.js`, `module-metaux.js`, `module-verres.js`, `module-innovants.js`.
+- Les douze modules, un fichier chacun, avec leurs propres dessins et leur atelier en mode lecture :
+  - Voir et faire voir des objets : `module-peinture.js` (tempera à l'œuf), `module-couleurs.js` (ombres colorées), `module-lumiere.js` (dessin à double lecture), `module-sources.js` (une peinture sous trois lampes), `module-photo.js` (chambre noire), `module-invisible.js` (jouer au restaurateur).
+  - Connaître et transformer les matériaux : `module-materiaux.js` (boîte d'échantillons), `module-carbone.js` (sculpture moléculaire), `module-polymeres.js` (bioplastique), `module-metaux.js` (gravure à l'eau-forte), `module-verres.js` (vitrail en sucre), `module-innovants.js` (pont de papier).
 
 La progression est enregistrée dans le navigateur de chaque élève (localStorage). Rien n'est bloqué : tous les modules sont ouverts, et chaque activité peut être passée.
 
-## Le module « Fabriquer une peinture »
-Onze activités : mémo sur les constituants, cartes, tri des ingrédients, association technique ↔ liant, mémo sur le séchage, quiz, **atelier tempera à l'œuf en mode lecture**, débrief de l'atelier, deux calculs guidés (adapter une recette, pourcentage de pigment) et un bilan (70 % pour valider).
+## Ce que contient chaque module
+Un ou deux mémos avec schémas, des cartes, un tri ou une association, un quiz, l'**atelier en mode lecture**, un débrief de l'atelier, un calcul guidé pas à pas (sauf « L'appareil photo » et « Voir sous la peinture », qui n'ont pas de calcul au programme) et un bilan (70 % pour valider).
+
+Les calculs guidés : doser une recette et pourcentage de pigment (peinture), facteur de pureté (couleurs), éclairement en lux (lumière), efficacité lumineuse (lampes), masse volumique (matériaux), hydrogènes d'un alcane (carbone), indice de polymérisation (plastiques), équilibrer une oxydoréduction (métaux), recette d'un verre (verres), score pondéré d'un matériau (composites).
 
 ## L'atelier en mode lecture, mains libres
 1. Mains propres, l'élève lit le matériel et la sécurité, règle le rythme (normal, plus lent, très lent), le bip et la lecture à voix haute, puis touche « Lancer ».
@@ -38,14 +38,18 @@ Onze activités : mémo sur les constituants, cartes, tri des ingrédients, asso
 5. Au vidéoprojecteur : espace = pause, flèches ou télécommande de présentation = étape suivante ou précédente, Échap = quitter.
 
 ## Les calculs guidés pas à pas
-Même méthode que Compas : chaque calcul est découpé en petites cases, avec un schéma en couleurs (rouge le pigment, bleu le liant, vert le résultat, jaune le nombre par lequel on multiplie).
+Même méthode que Compas : chaque calcul est découpé en petites cases, avec un schéma en couleurs (rouge et bleu pour les données, vert pour le résultat, jaune pour le nombre intermédiaire).
 - palier 1 : flèches et couleurs, avec l'explication sur chaque flèche ;
 - palier 2 : les couleurs restent, les flèches s'effacent ;
 - palier 3 : l'élève écrit directement le résultat, et « Montre-moi la méthode » réaffiche le schéma.
 Aux paliers 1 et 2 vient ensuite « Refais-le en entier maintenant », puis « Avec d'autres valeurs », et le bouton « Je valide : j'ai appris à faire ». Un bouton « Un coup de pouce » aide à chaque case, et après deux essais la réponse s'affiche : rien n'est bloquant.
 
-## Ajouter un module plus tard
-Chaque module est **un seul fichier** `module-<nom>.js`. Dans le dépôt GitHub : « Add file » → « Upload files », dépose le fichier, puis « Commit changes ». Les douze noms sont déjà prévus dans `plan.js` et `sw.js` : il n'y a rien d'autre à changer.
+## Mettre à jour
+Chaque module est **un seul fichier** `module-<nom>.js`. Dans le dépôt GitHub : « Add file » → « Upload files », dépose le ou les fichiers, puis « Commit changes ». GitHub remplace les anciens, la progression des élèves est conservée.
+
+## Historique des mises à jour
+- Première version : le socle et le module « Fabriquer une peinture ».
+- Les onze autres modules et le prisme redessiné (le rayon entre exactement sur la face du prisme) : ajouter les onze `module-*.js`, et remplacer `svg.js`, `index.html`, `sw.js`, `icone.svg`, `icone-192.png`, `icone-512.png`, `apple-touch-icon.png` et `README.md`. Le plus simple : déposer tous les fichiers du zip.
 
 ## Bon à savoir
 - Après un dépôt sur GitHub, le site met quelques minutes à se mettre à jour en ligne.
