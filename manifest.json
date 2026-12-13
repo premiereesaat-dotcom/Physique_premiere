@@ -1,0 +1,17 @@
+{
+  "name": "Prisme · physique-chimie en première STD2A",
+  "short_name": "Prisme",
+  "description": "La physique-chimie de première STD2A pour l'atelier : couleur, lumière, peinture, photo et matériaux.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#3b2d72",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
